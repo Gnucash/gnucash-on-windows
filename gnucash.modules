@@ -132,6 +132,7 @@
     <branch module="662/gwenhywfar-5.14.3.tar.gz" version="5.14.1"
             hash="sha256:be1371a668d4d42f113f9dbebd850a66c63437037a027d3c1148afff5503998b"
             repo="aqbanking">
+      <patch file="gwenhywfar-5.12-GWENHYWFAR-CB.patch" strip="1"/>
     </branch>
     <dependencies>
       <dep package="gcrypt"/>
