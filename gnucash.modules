@@ -204,10 +204,11 @@
 
   <autotools id="libofx" autogen-sh='autoreconf'>
     <branch repo="github-tar"
-	    module="libofx/libofx/releases/download/0.10.5/libofx-0.10.5.tar.gz"
-	    version="0.10.5">
+	    module="libofx/libofx/releases/download/0.10.9/libofx-0.10.9.tar.gz"
+	    version="0.10.9">
       <!--patch file="libofx-namespace-std.patch" strip="1"/>
       <patch file="libofx-build-once.patch" strip="1"/-->
+      <patch file="libofx-0.10.9-use-cxx20-allocate.patch" strip="1"/>
     </branch>
     <dependencies>
       <dep package="OpenSP"/>
